@@ -30,6 +30,9 @@ export default function Navbar() {
             <NavLink to="/" onClick={() => setIsOpen(false)}>Beranda</NavLink>
           </li>
           <li>
+            <NavLink to="/pembahasan" onClick={() => setIsOpen(false)}>Materi</NavLink>
+          </li>
+          <li>
             <NavLink to="/kalkulator" onClick={() => setIsOpen(false)}>Kalkulator</NavLink>
           </li>
           <li>

@@ -4,6 +4,7 @@ import Footer from "../components/Footer.jsx";
 import ScrollKeAtas from "../components/ScrollKeAtas.jsx";
 import PerbandinganDemo from "../components/PerbandinganDemo.jsx";
 import FormulaCard from "../components/FormulaCard.jsx";
+import Pembahasan from "./Pembahasan.jsx";
 
 export default function Beranda() {
   return (
@@ -14,15 +15,21 @@ export default function Beranda() {
         <div className="wadah hero__isi">
           <div className="hero__teks">
             <h1 className="hero__judul">
-              Urutan penting atau tidak? Dari situlah rumusnya berbeda.
+              PERKOM - Belajar Permutasi dan Kombinasi
             </h1>
             <p className="hero__paragraf">
               Pelajari permutasi dan kombinasi lewat contoh yang bisa kamu
-              utak-atik, hitung sendiri di kalkulator, lalu uji pemahamanmu
+              utak-atik, mempelajari materi melalui video, hitung sendiri di kalkulator, lalu uji pemahamanmu
               dengan kuis.
             </p>
             <div className="hero__aksi">
-              <Link to="/kalkulator" className="tombol tombol--utama">
+              <Link to="/pembahasan" className="tombol tombol--utama">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://w3.org">
+                  <path d="M8 5.14v14l11-7-11-7z" />
+                </svg>
+                Mulai belajar
+              </Link>
+              <Link to="/kalkulator" className="tombol tombol--garis">
                 Buka kalkulator
               </Link>
               <Link to="/kuis" className="tombol tombol--garis">
@@ -68,6 +75,7 @@ export default function Beranda() {
         <h2 id="judul-variasi" className="bagian__judul">
           Dua variasi yang sering muncul
         </h2>
+        <br />
         <div className="kisi kisi--dua">
           <FormulaCard
             nada="permutasi"

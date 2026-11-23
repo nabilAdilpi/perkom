@@ -1,11 +1,10 @@
 :root {
-  --global: #00bcd4;
+  --biru: #00bcd4;
   --kertas: #eef3f6;
   --garis: #d3e0e8;
   --putih: #ffffff;
   --tinta: #1b2a41;
   --tinta-pudar: #55657a;
-  --biru: #2f4bd8;
   --biru-muda: #e4e9fc;
   --hijau: #0f8b6d;
   --hijau-muda: #dcf3ec;
@@ -64,7 +63,7 @@ a {
 }
 
 :focus-visible {
-  outline: 3px solid var(--global);
+  outline: 3px solid var(--biru);
   outline-offset: 2px;
   box-shadow: 0 0 0 5px var(--tinta);
 }
@@ -72,6 +71,7 @@ a {
 .wadah {
   width: min(1080px, 100% - 2.5rem);
   margin-inline: auto;
+  margin-top: 10vh;
   text-align: center;
 }
 
@@ -79,7 +79,7 @@ a {
   position: absolute;
   left: -999px;
   top: 0;
-  background: var(--global);
+  background: var(--biru);
   padding: .5rem 1rem;
   z-index: 50;
 }
@@ -94,8 +94,7 @@ a {
   top: 0;
   left: 0;
   width: 100%;
-  background-color: #333;
-  color: white;
+  background-color: white;
   z-index: 1000;
   display: flex;
   padding: 10px;
@@ -113,6 +112,7 @@ a {
   gap: 1rem;
   padding-block: .6rem;
   flex-wrap: wrap;
+  background-color: white;
 }
 
 .nav-links {
@@ -123,19 +123,18 @@ a {
 }
 
 .nav-links a {
-  color: white;
   text-decoration: none;
   font-size: 18px;
 }
 
 .nav-links a.active {
-  color: var(--global);
-  border-bottom: 4px solid var(--global);
+  color: var(--biru);
+  border-bottom: 4px solid var(--biru);
   font-weight: bold;
 }
 
 .nav-links a:hover {
-  color: var(--global);
+  color: var(--biru);
 }
 
 .nav-toggle {
@@ -145,12 +144,13 @@ a {
   background: none;
   border: none;
   gap: 5px;
+  color: white;
 }
 
 .bar {
   width: 25px;
   height: 3px;
-  background-color: white;
+  background-color: black;
   transition: 0.3s;
 }
 
@@ -174,7 +174,7 @@ a {
 }
 
 .logo__ubin--biru {
-  background: var(--global);
+  background: var(--biru);
 }
 
 .logo__ubin--hijau {
@@ -207,7 +207,7 @@ a {
 }
 
 .navbar__tautan--aktif {
-  background: var(--global);
+  background: var(--biru);
   border-color: var(--tinta);
 }
 
@@ -219,17 +219,21 @@ a {
   padding: .7rem 1.3rem;
   border-radius: 10px;
   border: 2px solid var(--tinta);
+  text-align: center;
+  display: flex;
   text-decoration: none;
   cursor: pointer;
   transition: transform .08s, box-shadow .08s;
 }
 
 .tombol-not-found {
+  justify-content: center;
   margin-bottom: 23%;
+  
 }
 
 .tombol--utama {
-  background: var(--global);
+  background: var(--biru);
   color: #fff;
   box-shadow: 0 4px 0 var(--tinta);
 }
@@ -319,7 +323,7 @@ a {
 }
 
 .segmen--aktif {
-  background: var(--global);
+  background: var(--biru);
 }
 
 .demo__lajur {
@@ -332,7 +336,13 @@ a {
 .lajur {
   padding: 1rem;
   border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
   border: 2px solid;
+}
+
+.lajur:hover {
+  transform: translateY(-2px);
 }
 
 .lajur--biru {
@@ -445,6 +455,12 @@ a {
   border-radius: 14px;
   padding: 1.3rem;
   border-top-width: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.kartu:hover {
+  transform: translateY(-3px);
 }
 
 .kartu--permutasi {
@@ -507,6 +523,12 @@ a {
   border: 2px solid var(--tinta);
   border-radius: 12px;
   border-left-width: 10px;
+  transition: 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.penentu__baris:hover {
+  transform: translateY(-2px);
 }
 
 .penentu__baris--biru {
@@ -532,7 +554,7 @@ a {
   margin-top: 2rem;
   background: var(--tinta);
   color: #fff;
-  padding-block: 2.5rem;
+  padding-block: 2.5rem 5rem;
 }
 
 .ajakan__judul {
@@ -540,10 +562,10 @@ a {
 }
 
 .ajakan .tombol--utama {
-  background: var(--global);
+  background: var(--biru);
   color: var(--tinta);
   box-shadow: 0 4px 0 #5aecff;
-  border-color: var(--global);
+  border-color: var(--biru);
 }
 
 .ajakan .tombol--garis {
@@ -656,7 +678,7 @@ a {
 
 .chip {
   display: inline-block;
-  background: var(--global);
+  background: var(--biru);
   border: 2px solid var(--tinta);
   border-radius: 999px;
   padding: 0 .65rem;
@@ -743,7 +765,7 @@ a {
 
 .progres__isi {
   height: 100%;
-  background: var(--global);
+  background: var(--biru);
   transition: width .3s;
 }
 
@@ -774,7 +796,7 @@ a {
 }
 
 .pilihan__tombol:hover:not(:disabled) {
-  background: var(--global);
+  background: var(--biru);
 }
 
 .pilihan__tombol:disabled {
@@ -904,7 +926,7 @@ a {
 
 /* ---------- Footer ---------- */
 .footer {
-  margin-top: 10vh;
+  margin-top: 15vh;
   background: var(--putih);
   position: relative;
   border-top: 2px solid var(--tinta);
@@ -940,14 +962,14 @@ a {
     width: 100%;
     position: absolute;
     top: 60px;
-    left: 0;
-    background-color: #333;
+    right: 1rem;
     padding: 20px;
     gap: 15px;
   }
-
+  
   .nav-links.active {
     display: flex;
+    background-color: white;
   }
 
   .langkah__item {

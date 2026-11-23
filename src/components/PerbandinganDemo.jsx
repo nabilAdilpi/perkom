@@ -7,14 +7,12 @@ import {
 
 const HURUF = ["A", "B", "C", "D"];
 
-// Demo interaktif: memilih r huruf dari A, B, C, D.
 export default function PerbandinganDemo() {
   const [r, setR] = useState(2);
 
   const { susunan, pilihan, kelompok } = useMemo(() => {
     const susunan = daftarPermutasi(HURUF, r);
     const pilihan = daftarKombinasi(HURUF, r);
-    // Kelompokkan susunan yang berasal dari pilihan huruf yang sama
     const kelompok = pilihan.map((p) =>
       susunan.filter((s) => urutkanHuruf(s) === p)
     );
@@ -27,10 +25,10 @@ export default function PerbandinganDemo() {
     <section className="demo" aria-labelledby="judul-demo">
       <div className="demo__kepala">
         <h2 id="judul-demo" className="demo__judul">
-          Pilih {r} dari huruf A, B, C, D
+          Perbandingan antara permutasi dan kombinasi
         </h2>
         <div className="demo__pengatur" role="group" aria-label="Jumlah huruf yang dipilih">
-          {[1, 2, 3].map((nilai) => (
+          {[1, 2].map((nilai) => (
             <button
               key={nilai}
               type="button"

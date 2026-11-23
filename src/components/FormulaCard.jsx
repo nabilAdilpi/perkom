@@ -1,4 +1,3 @@
-// nada: "permutasi" (biru) | "kombinasi" (hijau) | "netral"
 export default function FormulaCard({
   nada = "netral",
   judul,

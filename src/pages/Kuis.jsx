@@ -39,7 +39,7 @@ export default function Kuis() {
         <h1 className="bagian__judul">Kuis permutasi dan kombinasi</h1>
         {!selesai && (
           <p className="bagian__intro">
-            Sepuluh soal pilihan ganda. Pembahasan muncul setelah kamu memilih.
+            Sepuluh soal pilihan ganda. Pembahasan akan muncul setelah memilih jawaban
           </p>
         )}
 
