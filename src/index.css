@@ -71,7 +71,6 @@ a {
 .wadah {
   width: min(1080px, 100% - 2.5rem);
   margin-inline: auto;
-  margin-top: 10vh;
   text-align: center;
 }
 
@@ -414,6 +413,7 @@ a {
 /* ---------- Bagian ---------- */
 .bagian {
   padding-block: 2.5rem;
+  margin-top: 10vh;
 }
 
 .bagian--sempit {
@@ -423,6 +423,7 @@ a {
 .bagian__judul {
   font-size: clamp(1.6rem, 3.4vw, 2.2rem);
   font-weight: 800;
+
 }
 
 .error {
@@ -938,9 +939,7 @@ a {
 }
 
 .footer__kecil {
-  font-size: .92rem;
   color: var(--tinta-pudar);
-  margin-top: .3rem;
 }
 
 /* ---------- Responsif ---------- */
@@ -985,10 +984,6 @@ a {
 
   .navbar {
     height: 70px;
-  }
-
-  .bagian__judul {
-    margin-top: 20%;
   }
 
   .error {
