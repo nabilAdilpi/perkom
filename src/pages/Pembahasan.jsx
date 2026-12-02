@@ -1,30 +1,27 @@
+import ScrollKeAtas from "../components/ScrollKeAtas.jsx";
 import Navbar from "../components/Navbar.jsx";
 import Footer from "../components/Footer.jsx";
-import ScrollKeAtas from "../components/ScrollKeAtas.jsx";
+import VideoCard from "../components/VideoCard.jsx";
+import dataVideo from "../data/dataVideo.js";
 
-export default function Pembahasan() {
-    return (
-        <>
-            <ScrollKeAtas />
-            <Navbar />
-            <section className="bagian wadah" aria-labelledby="judul-dua-cara">
-                <h2 id="judul-dua-cara" className="bagian__judul">
-                    Video pembahasan
-                </h2>
-                <p className="bagian__intro">
-                    Pelajari konsep logika proposisi melalui video penjelasan yang jelas dan interaktif
-                </p>
-                <iframe
-                    width="560"
-                    height="315"
-                    src="https://youtu.be/5gzk2ihAMTI?si=IxYuq0RlEPdb931F"
-                    title="YouTube video player"
-                    frameborder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowfullscreen>
-                </iframe>
-            </section>
-            <Footer />
-        </>
-    )
+export default function Video() {
+  return (
+    <>
+      <section className="wadah bagian">
+        <ScrollKeAtas />
+        <Navbar />
+        <h1 className="bagian__judul">Video pembahasan</h1>
+        <p className="bagian__intro">
+          Tonton penjelasan lengkap permutasi dan kombinasi. Jeda video setiap
+          kali ada contoh soal, coba kerjakan sendiri, lalu cek di kalkulator.
+        </p>
+        <div className="kisi kisi--dua video-kisi">
+          {dataVideo.map((video) => (
+            <VideoCard key={video.id} video={video} />
+          ))}
+        </div>
+      </section>
+      <Footer />
+    </>
+  );
 }

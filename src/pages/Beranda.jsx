@@ -4,7 +4,6 @@ import Footer from "../components/Footer.jsx";
 import ScrollKeAtas from "../components/ScrollKeAtas.jsx";
 import PerbandinganDemo from "../components/PerbandinganDemo.jsx";
 import FormulaCard from "../components/FormulaCard.jsx";
-import Pembahasan from "./Pembahasan.jsx";
 
 export default function Beranda() {
   return (
