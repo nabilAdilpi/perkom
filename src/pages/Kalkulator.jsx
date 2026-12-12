@@ -255,7 +255,6 @@ export default function Kalkulator() {
           </div>
         )}
       </section>
-      <Footer />
     </>
   );
 }

@@ -7,7 +7,7 @@ export default function TidakDitemukan() {
       <p className="bagian__intro">
         Halaman Tidak Ditemukan :(
       </p>
-      <Link to="/" className="tombol tombol--utama tombol-not-found">
+      <Link to="/" className="tombol tombol-not-found">
         Kembali ke beranda
       </Link>
     </section>

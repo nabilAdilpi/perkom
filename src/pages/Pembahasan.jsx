@@ -21,7 +21,6 @@ export default function Video() {
           ))}
         </div>
       </section>
-      <Footer />
     </>
   );
 }

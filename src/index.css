@@ -28,6 +28,7 @@ html {
 body {
   margin: 0;
   padding: 0;
+  min-height: 100%;
   font-family: var(--font-isi);
   font-size: 1.0625rem;
   line-height: 1.6;
@@ -219,19 +220,19 @@ a {
   border-radius: 10px;
   border: 2px solid var(--tinta);
   text-align: center;
-  display: flex;
   text-decoration: none;
   cursor: pointer;
   transition: transform .08s, box-shadow .08s;
 }
 
-.tombol-not-found {
-  justify-content: center;
-  margin-bottom: 23%;
-  
+.tombol--utama {
+  background: var(--biru);
+  color: #fff;
+  display: flex;
+  box-shadow: 0 4px 0 var(--tinta);
 }
 
-.tombol--utama {
+.tombol-not-found {
   background: var(--biru);
   color: #fff;
   box-shadow: 0 4px 0 var(--tinta);
@@ -427,7 +428,8 @@ a {
 }
 
 .error {
-  margin-top: 25vh;
+  display: grid;
+  place-items: center;
 }
 
 .bagian__intro {
@@ -471,6 +473,7 @@ a {
 
 .kartu:hover {
   transform: translateY(-3px);
+  box-shadow: 0 2px 0 0 black;
 }
 
 .kartu--permutasi {
@@ -539,6 +542,7 @@ a {
 
 .penentu__baris:hover {
   transform: translateY(-2px);
+  box-shadow: 0 2px 0 0 black;
 }
 
 .penentu__baris--biru {
@@ -562,6 +566,7 @@ a {
 /* ---------- Ajakan ---------- */
 .ajakan {
   margin-top: 2rem;
+  margin-bottom: 3rem;
   background: var(--tinta);
   color: #fff;
   padding-block: 2.5rem 5rem;
@@ -935,8 +940,19 @@ a {
 }
 
 /* ---------- Footer ---------- */
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
 .footer {
-  margin-top: 10vh;
+  margin: 0;
   background: var(--putih);
   position: relative;
   border-top: 2px solid var(--tinta);

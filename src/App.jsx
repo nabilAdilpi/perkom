@@ -4,6 +4,7 @@ import Kalkulator from "./pages/Kalkulator.jsx";
 import Kuis from "./pages/Kuis.jsx";
 import Pembahasan from "./pages/Pembahasan.jsx";
 import TidakDitemukan from "./pages/TidakDitemukan.jsx";
+import Footer from "./components/Footer.jsx";
 
 // Jalur (routing) antar halaman
 export default function App() {
@@ -18,6 +19,7 @@ export default function App() {
           <Route path="*" element={<TidakDitemukan />} />
         </Routes>
       </main>
+      <Footer />
     </>
   );
 }
