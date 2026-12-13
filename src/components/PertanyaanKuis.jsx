@@ -76,7 +76,7 @@ export default function PertanyaanKuis({
       </div>
 
       {sudahMenjawab && (
-        <button type="button" className="tombol tombol--utama" onClick={onLanjut}>
+        <button type="button" className="tombol tombol--utama tombol--kuis" onClick={onLanjut}>
           {terakhir ? "Lihat hasil" : "Soal berikutnya"}
         </button>
       )}

@@ -1,6 +1,5 @@
 import { useState } from "react";
 import Navbar from "../components/Navbar.jsx";
-import Footer from "../components/Footer.jsx";
 import ScrollKeAtas from "../components/ScrollKeAtas.jsx";
 import PertanyaanKuis from "../components/PertanyaanKuis.jsx";
 import HasilKuis from "../components/HasilKuis.jsx";

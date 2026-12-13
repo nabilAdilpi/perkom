@@ -3,7 +3,7 @@ const dataVideo = [
     id: "permutasi",
     nada: "biru",
     judul: "Pengenalan Permutasi",
-    idYoutube: "0iCJlcG4Ob4",
+    idYoutube: "VCXnh5-sFIA",
     kolomKiri: {
       judul: "Materi yang dibahas",
       ikon: "daftar",
@@ -29,7 +29,7 @@ const dataVideo = [
     id: "kombinasi",
     nada: "hijau",
     judul: "Pengenalan Kombinasi",
-    idYoutube: "R4zgcsAQSh0",
+    idYoutube: "mH2VYqjTvLI",
     kolomKiri: {
       judul: "Materi yang dibahas",
       ikon: "daftar",

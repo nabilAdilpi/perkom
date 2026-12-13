@@ -1,6 +1,5 @@
 import { useMemo, useState } from "react";
 import Navbar from "../components/Navbar.jsx";
-import Footer from "../components/Footer.jsx";
 import ScrollKeAtas from "../components/ScrollKeAtas.jsx";
 import LangkahHitung from "../components/LangkahHitung.jsx";
 import DaftarUbin from "../components/DaftarUbin.jsx";

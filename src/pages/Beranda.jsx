@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import Navbar from "../components/Navbar.jsx";
-import Footer from "../components/Footer.jsx";
 import ScrollKeAtas from "../components/ScrollKeAtas.jsx";
 import PerbandinganDemo from "../components/PerbandinganDemo.jsx";
 import FormulaCard from "../components/FormulaCard.jsx";
@@ -21,20 +20,20 @@ export default function Beranda() {
               utak-atik, mempelajari materi melalui video, hitung sendiri di kalkulator, lalu uji pemahamanmu
               dengan kuis.
             </p>
-            <div className="hero__aksi">
-              <Link to="/pembahasan" className="tombol tombol--utama">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://w3.org">
-                  <path d="M8 5.14v14l11-7-11-7z" />
-                </svg>
-                Mulai belajar
-              </Link>
-              <Link to="/kalkulator" className="tombol tombol--garis">
-                Buka kalkulator
-              </Link>
-              <Link to="/kuis" className="tombol tombol--garis">
-                Mulai kuis
-              </Link>
-            </div>
+          </div>
+          <div className="hero__aksi">
+            <Link to="/pembahasan" className="tombol tombol--utama">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://w3.org">
+                <path d="M8 5.14v14l11-7-11-7z" />
+              </svg>
+              Mulai belajar
+            </Link>
+            <Link to="/kalkulator" className="tombol tombol--garis">
+              Buka kalkulator
+            </Link>
+            <Link to="/kuis" className="tombol tombol--garis">
+              Mulai kuis
+            </Link>
           </div>
         </div>
         <div className="wadah">

@@ -1,6 +1,5 @@
 import ScrollKeAtas from "../components/ScrollKeAtas.jsx";
 import Navbar from "../components/Navbar.jsx";
-import Footer from "../components/Footer.jsx";
 import VideoCard from "../components/VideoCard.jsx";
 import dataVideo from "../data/dataVideo.js";
 
